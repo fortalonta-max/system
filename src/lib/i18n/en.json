@@ -1,0 +1,119 @@
+{
+  "app": { "name": "Sales & Inventory", "tagline": "Offline POS & Stock Management" },
+  "nav": {
+    "dashboard": "Dashboard", "pos": "POS", "products": "Products",
+    "inventory": "Inventory", "customers": "Customers", "suppliers": "Suppliers",
+    "purchases": "Purchases", "invoices": "Invoices", "reports": "Reports",
+    "accounting": "Accounting",
+    "advanced_accounting": "Advanced Accounting",
+    "settings": "Settings", "logout": "Logout"
+  },
+  "auth": {
+    "login": "Sign In", "username": "Username", "password": "Password",
+    "signing_in": "Signing in...", "invalid": "Invalid username or password",
+    "welcome": "Welcome back", "first_run": "First-run setup — default admin created. Username: admin, Password: admin. Change it in Settings."
+  },
+  "common": {
+    "save": "Save", "cancel": "Cancel", "delete": "Delete", "edit": "Edit",
+    "add": "Add", "search": "Search", "actions": "Actions", "name": "Name",
+    "phone": "Phone", "email": "Email", "address": "Address", "total": "Total",
+    "subtotal": "Subtotal", "discount": "Discount", "tax": "Tax", "qty": "Qty",
+    "price": "Price", "date": "Date", "status": "Status", "all": "All",
+    "yes": "Yes", "no": "No", "confirm": "Are you sure?", "loading": "Loading...",
+    "empty": "No records found", "export": "Export", "import": "Import",
+    "print": "Print", "close": "Close", "filter": "Filter", "today": "Today",
+    "this_month": "This month", "language": "Language", "theme": "Theme",
+    "light": "Light", "dark": "Dark", "balance": "Balance", "enabled": "Enabled"
+  },
+  "dashboard": {
+    "title": "Dashboard", "sales_today": "Sales Today", "sales_month": "Sales This Month",
+    "revenue_today": "Revenue Today", "low_stock": "Low Stock Alerts",
+    "recent_invoices": "Recent Invoices", "top_products": "Top Selling Products",
+    "no_low_stock": "All stock levels are healthy", "invoices_count": "Invoices",
+    "profit_today": "Profit Today", "profit_month": "Profit This Month"
+  },
+  "products": {
+    "title": "Products", "new": "New Product", "sku": "SKU", "barcode": "Barcode",
+    "category": "Category", "cost": "Cost Price", "sell": "Sell Price", "stock": "Stock",
+    "min_stock": "Min Stock", "tax_rate": "Tax Rate %", "image": "Image",
+    "image_hint": "PNG/JPG stored locally",
+    "pack_pricing": "Pack Pricing", "pack": "Pack",
+    "pack_hint": "Enable each pack size you sell. Stock is tracked in base units.",
+    "units": "units"
+  },
+  "pos": {
+    "title": "Point of Sale", "scan_or_search": "Scan barcode or search product...",
+    "cart_empty": "Cart is empty — scan or search a product",
+    "customer": "Customer (optional)", "walk_in": "Walk-in",
+    "payment": "Payment", "cash": "Cash", "card": "Card", "credit": "Credit",
+    "checkout": "Checkout", "paid": "Amount Paid", "change": "Change",
+    "invoice_saved": "Invoice saved", "out_of_stock": "Out of stock",
+    "hold": "Hold", "resume": "Resume", "new_sale": "New Sale",
+    "delivery_cost": "Delivery Cost", "invoice_date": "Invoice Date",
+    "actual_delivery_cost": "Actual Delivery Cost"
+  },
+  "customers": { "title": "Customers", "new": "New Customer", "history": "Purchase History" },
+  "suppliers": { "title": "Suppliers", "new": "New Supplier" },
+  "purchases": { "title": "Purchases", "new": "New Purchase", "supplier": "Supplier", "ref_no": "Ref No." },
+  "invoices": {
+    "title": "Invoices", "invoice_no": "Invoice No.", "items": "Items",
+    "unit_price": "Unit Price", "line_total": "Total",
+    "order_details": "Order Details", "payment_info": "Payment Info",
+    "delete_title": "Delete Invoice",
+    "delete_confirm": "Are you sure you want to delete invoice {{invoice}}? This action cannot be undone.",
+    "delete_note": "Stock quantities will be automatically restored for all items in this invoice."
+  },
+  "inventory": { "title": "Inventory", "movements": "Stock Movements", "type": "Type", "adjustment": "Adjustment" },
+  "reports": {
+    "title": "Reports", "sales_report": "Sales Report", "profit_report": "Profit Report",
+    "inventory_report": "Inventory Report", "from": "From", "to": "To",
+    "export_pdf": "Export PDF", "export_excel": "Export Excel", "profit": "Profit",
+    "net_profit": "Net Profit", "gross_profit": "Gross Profit", "delivery_cost": "Delivery Cost",
+    "total_cost": "Total Cost", "inventory_value": "Inventory Value"
+  },
+  "adv_accounting": {
+    "title": "Advanced Accounting",
+    "subtitle": "CFO dashboard — real-time financial intelligence across all metrics",
+    "health_score": "Financial Health Score",
+    "tab_financial": "Financial",
+    "tab_growth": "Growth",
+    "tab_customer": "Customer",
+    "tab_investment": "Investment",
+    "tab_management": "Management"
+  },
+  "accounting": {
+    "title": "Accounting",
+    "expenses": "Expenses",
+    "revenues": "Revenues",
+    "add_expense": "Add Expense",
+    "add_revenue": "Add Revenue",
+    "total_expenses": "Total Expenses",
+    "total_advertising": "Total Advertising",
+    "total_revenue": "Total Revenue",
+    "net_profit": "Net Profit",
+    "balance": "Profit / Loss Balance",
+    "profit": "Profit",
+    "loss": "Loss",
+    "category": "Category",
+    "raw_materials": "Raw Materials",
+    "advertising": "Advertising",
+    "other": "Other",
+    "description": "Description",
+    "amount": "Amount",
+    "date": "Date",
+    "no_entries": "No entries yet",
+    "expense_saved": "Expense saved",
+    "revenue_saved": "Revenue saved",
+    "deleted": "Entry deleted",
+    "invalid_entry": "Please fill in description and a valid amount"
+  },
+  "settings": {
+    "title": "Settings", "store_info": "Store Information", "store_name": "Store Name",
+    "currency": "Currency", "currency_symbol": "Currency Symbol",
+    "tax_default": "Default Tax %", "backup": "Backup & Restore",
+    "export_backup": "Export Backup", "import_backup": "Import Backup",
+    "last_backup": "Last Backup", "never": "Never", "change_password": "Change Password",
+    "new_password": "New Password", "saved": "Saved", "backup_done": "Backup exported",
+    "restore_done": "Restore complete", "users": "Users"
+  }
+}

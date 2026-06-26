@@ -1,0 +1,119 @@
+{
+  "app": { "name": "المبيعات والمخزون", "tagline": "نظام نقاط بيع ومخزون يعمل بدون إنترنت" },
+  "nav": {
+    "dashboard": "الرئيسية", "pos": "نقطة البيع", "products": "المنتجات",
+    "inventory": "المخزون", "customers": "العملاء", "suppliers": "الموردين",
+    "purchases": "المشتريات", "invoices": "الفواتير", "reports": "التقارير",
+    "accounting": "المحاسبة",
+    "advanced_accounting": "المحاسبة المتقدمة",
+    "settings": "الإعدادات", "logout": "تسجيل خروج"
+  },
+  "auth": {
+    "login": "تسجيل الدخول", "username": "اسم المستخدم", "password": "كلمة المرور",
+    "signing_in": "جارٍ الدخول...", "invalid": "اسم المستخدم أو كلمة المرور غير صحيحة",
+    "welcome": "مرحباً بعودتك", "first_run": "تم إنشاء حساب مسؤول افتراضي — admin / admin. غيّر كلمة المرور من الإعدادات."
+  },
+  "common": {
+    "save": "حفظ", "cancel": "إلغاء", "delete": "حذف", "edit": "تعديل",
+    "add": "إضافة", "search": "بحث", "actions": "إجراءات", "name": "الاسم",
+    "phone": "الهاتف", "email": "البريد", "address": "العنوان", "total": "الإجمالي",
+    "subtotal": "المجموع", "discount": "خصم", "tax": "ضريبة", "qty": "الكمية",
+    "price": "السعر", "date": "التاريخ", "status": "الحالة", "all": "الكل",
+    "yes": "نعم", "no": "لا", "confirm": "هل أنت متأكد؟", "loading": "جارٍ التحميل...",
+    "empty": "لا توجد سجلات", "export": "تصدير", "import": "استيراد",
+    "print": "طباعة", "close": "إغلاق", "filter": "تصفية", "today": "اليوم",
+    "this_month": "هذا الشهر", "language": "اللغة", "theme": "المظهر",
+    "light": "فاتح", "dark": "داكن", "balance": "الرصيد", "enabled": "مفعّل"
+  },
+  "dashboard": {
+    "title": "لوحة التحكم", "sales_today": "مبيعات اليوم", "sales_month": "مبيعات الشهر",
+    "revenue_today": "إيرادات اليوم", "low_stock": "تنبيهات المخزون المنخفض",
+    "recent_invoices": "أحدث الفواتير", "top_products": "الأكثر مبيعاً",
+    "no_low_stock": "جميع مستويات المخزون جيدة", "invoices_count": "الفواتير",
+    "profit_today": "ربح اليوم", "profit_month": "ربح الشهر"
+  },
+  "products": {
+    "title": "المنتجات", "new": "منتج جديد", "sku": "الرمز", "barcode": "الباركود",
+    "category": "الفئة", "cost": "التكلفة", "sell": "سعر البيع", "stock": "المخزون",
+    "min_stock": "الحد الأدنى", "tax_rate": "نسبة الضريبة", "image": "الصورة",
+    "image_hint": "PNG/JPG، تُخزّن محلياً",
+    "pack_pricing": "تسعير العبوات", "pack": "العبوة",
+    "pack_hint": "فعّل كل حجم عبوة تبيعه. المخزون بالوحدات المفردة.",
+    "units": "وحدة"
+  },
+  "pos": {
+    "title": "نقطة البيع", "scan_or_search": "امسح الباركود أو ابحث عن منتج...",
+    "cart_empty": "السلة فارغة — امسح أو ابحث عن منتج",
+    "customer": "العميل (اختياري)", "walk_in": "عميل عابر",
+    "payment": "الدفع", "cash": "نقدي", "card": "بطاقة", "credit": "آجل",
+    "checkout": "إتمام البيع", "paid": "المدفوع", "change": "الباقي",
+    "invoice_saved": "تم حفظ الفاتورة", "out_of_stock": "نفذ المخزون",
+    "hold": "تعليق", "resume": "استئناف", "new_sale": "بيع جديد",
+    "delivery_cost": "تكلفة التوصيل", "invoice_date": "تاريخ الفاتورة",
+    "actual_delivery_cost": "تكلفة التوصيل الفعلية"
+  },
+  "customers": { "title": "العملاء", "new": "عميل جديد", "history": "سجل المشتريات" },
+  "suppliers": { "title": "الموردين", "new": "مورد جديد" },
+  "purchases": { "title": "المشتريات", "new": "شراء جديد", "supplier": "المورد", "ref_no": "المرجع" },
+  "invoices": {
+    "title": "الفواتير", "invoice_no": "رقم الفاتورة", "items": "العناصر",
+    "unit_price": "سعر الوحدة", "line_total": "الإجمالي",
+    "order_details": "تفاصيل الطلب", "payment_info": "معلومات الدفع",
+    "delete_title": "حذف الفاتورة",
+    "delete_confirm": "هل أنت متأكد من حذف الفاتورة {{invoice}}؟ لا يمكن التراجع عن هذا الإجراء.",
+    "delete_note": "سيتم استعادة كميات المخزون تلقائياً لجميع عناصر هذه الفاتورة."
+  },
+  "inventory": { "title": "المخزون", "movements": "حركات المخزون", "type": "النوع", "adjustment": "تسوية" },
+  "reports": {
+    "title": "التقارير", "sales_report": "تقرير المبيعات", "profit_report": "تقرير الأرباح",
+    "inventory_report": "تقرير المخزون", "from": "من", "to": "إلى",
+    "export_pdf": "تصدير PDF", "export_excel": "تصدير Excel", "profit": "الربح",
+    "net_profit": "صافي الربح", "gross_profit": "الربح الإجمالي", "delivery_cost": "تكلفة التوصيل",
+    "total_cost": "إجمالي التكلفة", "inventory_value": "قيمة المخزون"
+  },
+  "adv_accounting": {
+    "title": "المحاسبة المتقدمة",
+    "subtitle": "لوحة المدير المالي — ذكاء مالي فوري عبر جميع المؤشرات",
+    "health_score": "مؤشر الصحة المالية",
+    "tab_financial": "المالية",
+    "tab_growth": "النمو",
+    "tab_customer": "العملاء",
+    "tab_investment": "الاستثمار",
+    "tab_management": "الإدارة"
+  },
+  "accounting": {
+    "title": "المحاسبة",
+    "expenses": "المصروفات",
+    "revenues": "الإيرادات",
+    "add_expense": "إضافة مصروف",
+    "add_revenue": "إضافة إيراد",
+    "total_expenses": "إجمالي المصروفات",
+    "total_advertising": "إجمالي الإعلانات",
+    "total_revenue": "إجمالي الإيرادات",
+    "net_profit": "صافي الربح",
+    "balance": "رصيد الربح / الخسارة",
+    "profit": "ربح",
+    "loss": "خسارة",
+    "category": "الفئة",
+    "raw_materials": "المواد الخام",
+    "advertising": "الإعلانات",
+    "other": "أخرى",
+    "description": "الوصف",
+    "amount": "المبلغ",
+    "date": "التاريخ",
+    "no_entries": "لا توجد سجلات بعد",
+    "expense_saved": "تم حفظ المصروف",
+    "revenue_saved": "تم حفظ الإيراد",
+    "deleted": "تم حذف السجل",
+    "invalid_entry": "يرجى إدخال وصف ومبلغ صحيح"
+  },
+  "settings": {
+    "title": "الإعدادات", "store_info": "بيانات المتجر", "store_name": "اسم المتجر",
+    "currency": "العملة", "currency_symbol": "رمز العملة",
+    "tax_default": "الضريبة الافتراضية %", "backup": "النسخ الاحتياطي",
+    "export_backup": "تصدير نسخة", "import_backup": "استيراد نسخة",
+    "last_backup": "آخر نسخة", "never": "أبداً", "change_password": "تغيير كلمة المرور",
+    "new_password": "كلمة المرور الجديدة", "saved": "تم الحفظ", "backup_done": "تم تصدير النسخة",
+    "restore_done": "تمت الاستعادة", "users": "المستخدمون"
+  }
+}
